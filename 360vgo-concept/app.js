@@ -12,3 +12,33 @@ const h=$("header");const sc=()=>h.classList.toggle("s",scrollY>20);sc();addEven
 const bg=$(".burger");bg&&(bg.onclick=()=>$("nav").classList.toggle("open"));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+(function(){
+  const root=document.querySelector("[data-sg-gallery]");
+  if(!root) return;
+  const shots=[
+    {src:"assets/sg/01-home-armed.webp",alt:"StealthGuard Home screen, with Arm, Remote Arm and Emergency SOS",cap:"Home screen, with Arm, Remote Arm and Emergency SOS"},
+    {src:"assets/sg/02-room-sweep.webp",alt:"Room Sweep showing a possible hidden camera",cap:"Room Sweep, with a possible hidden camera flagged"},
+    {src:"assets/sg/03-bluetooth-scan.webp",alt:"Room Sweep Bluetooth scan for trackers and unknown devices",cap:"Bluetooth scan for trackers and unknown devices"},
+    {src:"assets/sg/04-alerts.webp",alt:"Notifications inbox with motion, unknown-person and device-tamper alerts",cap:"Alerts inbox: motion, unknown person and device tamper"}
+  ];
+  let i=0;
+  const img=root.querySelector("[data-sg-main]");
+  const cap=root.querySelector("[data-sg-cap]");
+  const thumbs=[...root.querySelectorAll("[data-sg-thumb]")];
+  const show=n=>{
+    i=(n+shots.length)%shots.length;
+    img.src=shots[i].src;
+    img.alt=shots[i].alt;
+    if(cap) cap.textContent=shots[i].cap;
+    thumbs.forEach((b,k)=>{
+      const on=k===i;
+      b.classList.toggle("on",on);
+      b.setAttribute("aria-selected",on?"true":"false");
+    });
+  };
+  thumbs.forEach((b,k)=>b.addEventListener("click",()=>show(k)));
+  const prev=root.querySelector("[data-sg-prev]");
+  const next=root.querySelector("[data-sg-next]");
+  prev&&prev.addEventListener("click",()=>show(i-1));
+  next&&next.addEventListener("click",()=>show(i+1));
+})();
