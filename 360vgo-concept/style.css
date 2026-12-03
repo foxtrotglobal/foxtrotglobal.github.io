@@ -80,3 +80,20 @@ footer{background:#050914;padding:56px 0 30px;color:var(--mut);font-size:.9rem;b
 @media(max-width:900px){.three,.sectors,.steps,.promo,.contact,footer .wrap{grid-template-columns:1fr}.trust .wrap{grid-template-columns:1fr 1fr}section{padding:72px 0}.promo{padding:32px}.hero svg.net{opacity:.25;width:120%}
 .burger{display:block}nav{position:absolute;top:76px;left:0;right:0;background:#070d1cfa;flex-direction:column;padding:20px;display:none;gap:16px}nav.open{display:flex}}
 .light .panel{background:#fff;border-color:#dbe4f5;color:#0a1226}.light .panel p{color:#4a5b7d}
+
+.sg-hero-art,.sg-banner{margin:0;background:#050914;line-height:0}
+.sg-hero-art img,.sg-banner img{display:block;width:100%;height:auto}
+.sg-banner a{display:block}
+.sg-clip{max-width:752px;margin:36px auto 0;text-align:center}
+.sg-clip video{width:100%;height:auto;border-radius:16px;border:1px solid #ffffff22;display:block;background:#000}
+.sg-clip .fine{margin-top:10px}
+.promo-hero{max-width:360px;border-radius:16px;overflow:hidden;border:1px solid #ffffff22;box-shadow:0 16px 32px -16px #00c2ff88}
+.promo-hero img{display:block;width:100%;height:auto}
+
+.sg-feature-gallery{background:#050914}
+.sg-feature{margin:0;line-height:0;border-top:1px solid #ffffff14}
+.sg-feature img{display:block;width:100%;height:auto}
+.promo-poster{display:block;max-width:440px;width:100%;margin:0 auto;border-radius:20px;overflow:hidden;border:1px solid #ffffff22;box-shadow:0 24px 48px -20px #00c2ff99;justify-self:center}
+.promo-poster img{display:block;width:100%;height:auto;background:#070d1c}
+.promo-price{display:flex;align-items:center;gap:16px;margin-top:22px;flex-wrap:wrap}
+@media(max-width:900px){.promo-poster{max-width:340px}}
