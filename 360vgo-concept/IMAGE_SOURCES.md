@@ -14,7 +14,7 @@ Official StealthGuard artwork only. No generated or mock screenshots. No SOF or 
 - `assets/sg/03-bluetooth-scan.webp` — official iPhone screenshot (Room Sweep Bluetooth/tracker scan), from `/workspace/stealthguard-assets/iphone-final/05-bluetooth-scan.jpg`.
 - `assets/sg/04-alerts.webp` — official App Store screenshot (Notifications inbox), from `/workspace/stealthguard-manual/appstore/06-alerts.png`.
 
-Feature copy is drawn from the StealthGuard US App Store listing (`https://apps.apple.com/us/app/stealthguard/id6770179908`, saved at `/workspace/stealthguard-manual/appstore/page.html`) and the StealthGuard Operations Manual / Feature Bulletin (`/workspace/stealthguard-manual/manual.md`).
+Feature copy is drawn from the StealthGuard US App Store listing (saved at `/workspace/stealthguard-manual/appstore/page.html`) and the StealthGuard Operations Manual / Feature Bulletin (`/workspace/stealthguard-manual/manual.md`).
 
 
 ## StealthGuard marketing graphics and clip (added 2 Dec 2026, evening)
